@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173D2B">
+  <meta name="description" content="Herbário Medicinal: portal educativo sobre botânica, história, tradição, evidências científicas e segurança de plantas. Conteúdo informativo, sem orientação de automedicação.">
+  <meta name="keywords" content="herbário, botânica, plantas medicinais, educação, ciência, segurança">
+  <meta property="og:title" content="Herbário Medicinal — Conhecimento natural, ciência e tradição">
+  <meta property="og:description" content="Um guia botânico educativo com informação responsável e referências científicas.">
+  <meta property="og:type" content="website">
+  <title>Herbário Medicinal | Conhecimento natural, ciência e tradição</title>
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <div class="preloader" id="preloader" aria-label="Carregando o Herbário Medicinal">
+    <div class="preloader-mark" aria-hidden="true">✳</div>
+    <span>HERBÁRIO MEDICINAL</span>
+  </div>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Herbário Medicinal — página inicial">
+        <span class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img"><path d="M24 39V13M24 27C11 28 8 18 9 9c10 0 17 4 15 18Zm0 4c13 0 17-9 15-19-10 1-17 5-15 19Z"/><path d="M24 39c-3-5-7-7-12-8m12 8c3-5 7-7 12-8"/></svg>
+        </span>
+        <span class="brand-copy"><strong>HERBÁRIO</strong><small>MEDICINAL</small></span>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#catalogo">Plantas</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">O projeto</a>
+        <a href="#fontes">Referências</a>
+      </nav>
+      <a class="header-cta" href="#catalogo">Explorar catálogo <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div id="homeView">
+      <section class="hero" id="inicio">
+        <div class="hero-image" role="img" aria-label="Vegetação verde em ambiente natural"></div>
+        <div class="hero-shade"></div>
+        <div class="container hero-content">
+          <p class="eyebrow light"><span></span> BOTÂNICA • CULTURA • CIÊNCIA</p>
+          <h1>Conhecimento natural,<br><em>ciência e tradição.</em></h1>
+          <p class="hero-lead">Um espaço para conhecer as plantas, compreender suas histórias e explorar o que a ciência já investigou — com responsabilidade e informação confiável.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#catalogo">Explorar plantas <span aria-hidden="true">→</span></a>
+            <a class="hero-text-link" href="#sobre">Conheça o projeto <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span><span>Conhecimento botânico acessível e responsável</span></div>
+        </div>
+        <div class="hero-side-label" aria-hidden="true">HERBÁRIO • EST. 2026</div>
+      </section>
+
+      <section class="intro-strip" aria-label="Sobre o conteúdo">
+        <div class="container intro-strip-grid">
+          <div><span class="strip-number">06</span><span class="strip-label">espécies no catálogo</span></div>
+          <div><span class="strip-number">05</span><span class="strip-label">fichas botânicas detalhadas</span></div>
+          <div><span class="strip-number">01</span><span class="strip-label">compromisso: informação responsável</span></div>
+        </div>
+      </section>
+
+      <section class="section catalog-section" id="catalogo">
+        <div class="container">
+          <div class="section-heading heading-row reveal">
+            <div>
+              <p class="eyebrow"><span></span> ACERVO BOTÂNICO</p>
+              <h2>Conheça as <em>espécies</em></h2>
+              <p class="section-description">Explore as fichas, compare características botânicas e entenda o que é tradição, pesquisa preliminar e evidência científica.</p>
+            </div>
+            <div class="catalog-count"><strong id="visibleCount">06</strong><span>itens no acervo</span></div>
+          </div>
+
+          <div class="catalog-tools reveal">
+            <label class="search-field" for="plantSearch">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+              <input id="plantSearch" type="search" placeholder="Pesquisar nome popular ou científico..." autocomplete="off">
+              <kbd>⌕</kbd>
+            </label>
+            <label class="filter-field" for="plantFilter">
+              <span>Filtrar por grupo</span>
+              <select id="plantFilter">
+                <option value="all">Todas as categorias</option>
+                <option value="herb">Ervas</option>
+                <option value="grass">Gramíneas</option>
+                <option value="shrub">Arbustos</option>
+                <option value="tree">Árvores</option>
+                <option value="regulatory">Informação regulatória</option>
+              </select>
+            </label>
+          </div>
+          <p id="searchStatus" class="search-status" aria-live="polite"></p>
+          <div class="plant-grid" id="plantGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="feature-band" id="sobre">
+        <div class="container feature-grid">
+          <div class="feature-copy reveal">
+            <p class="eyebrow light"><span></span> UM OLHAR MAIS COMPLETO</p>
+            <h2>Natureza merece<br><em>conhecimento.</em></h2>
+            <p>Uma planta pode carregar séculos de história e, ao mesmo tempo, levantar novas perguntas científicas. Por isso, cada ficha separa o uso tradicional dos resultados de laboratório e dos dados clínicos disponíveis.</p>
+            <a class="button button-outline-light" href="#fontes">Conhecer as referências <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="feature-points reveal">
+            <article><span class="feature-icon">01</span><div><h3>Identificação botânica</h3><p>Família, origem e características descritas com apoio taxonômico.</p></div></article>
+            <article><span class="feature-icon">02</span><div><h3>Tradição e pesquisa</h3><p>Contexto cultural sem confundir relatos populares com comprovação clínica.</p></div></article>
+            <article><span class="feature-icon">03</span><div><h3>Segurança em primeiro lugar</h3><p>Alertas, limites de evidência e referências para leitura crítica.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="galeria">
+        <div class="container">
+          <div class="section-heading heading-row reveal">
+            <div>
+              <p class="eyebrow"><span></span> DETALHES DA NATUREZA</p>
+              <h2>Galeria <em>botânica</em></h2>
+              <p class="section-description">Fotografias das espécies do acervo. Toque em uma imagem para ampliar e consultar os créditos.</p>
+            </div>
+            <span class="gallery-index">01 — 05</span>
+          </div>
+          <div class="gallery-grid" id="galleryGrid"></div>
+          <p class="gallery-footnote">A seção regulatória sobre Cannabis não apresenta imagem botânica nem conteúdo de identificação nesta versão.</p>
+        </div>
+      </section>
+
+      <section class="sources-section" id="fontes">
+        <div class="container sources-inner reveal">
+          <div>
+            <p class="eyebrow light"><span></span> TRANSPARÊNCIA CIENTÍFICA</p>
+            <h2>Fontes antes de<br><em>afirmações.</em></h2>
+          </div>
+          <div class="sources-copy">
+            <p>O acervo prioriza bases taxonômicas, documentos de autoridades sanitárias e literatura científica. As fontes são indicadas nas fichas para facilitar a conferência e a leitura crítica.</p>
+            <a class="button button-light" href="#referencias">Ver bibliografia <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section references-section" id="referencias">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span></span> BIBLIOTECA DE CONSULTA</p>
+            <h2>Referências <em>e fontes</em></h2>
+            <p class="section-description">Links para instituições, bases taxonômicas e artigos utilizados como ponto de partida para o conteúdo.</p>
+          </div>
+          <div class="reference-list" id="referenceList"></div>
+          <p class="reference-disclaimer">As referências não substituem avaliação profissional. Uma publicação científica pode investigar uma hipótese sem comprovar benefício clínico.</p>
+        </div>
+      </section>
+    </div>
+
+    <section id="detailView" class="detail-view" hidden aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="#inicio">
+        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 39V13M24 27C11 28 8 18 9 9c10 0 17 4 15 18Zm0 4c13 0 17-9 15-19-10 1-17 5-15 19Z"/><path d="M24 39c-3-5-7-7-12-8m12 8c3-5 7-7 12-8"/></svg></span>
+        <span class="brand-copy"><strong>HERBÁRIO</strong><small>MEDICINAL</small></span>
+      </a>
+      <p>Um projeto educativo sobre botânica, história e ciência.</p>
+      <a class="back-top" href="#topo">Voltar ao topo ↑</a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Herbário Medicinal</span>
+      <span>Conteúdo exclusivamente educativo.</span>
+      <span>Feito para aprender com responsabilidade.</span>
+    </div>
+  </footer>
+
+  <dialog class="image-dialog" id="imageDialog" aria-label="Imagem ampliada">
+    <button class="dialog-close" id="dialogClose" aria-label="Fechar imagem">×</button>
+    <img id="dialogImage" src="" alt="">
+    <div class="dialog-caption"><strong id="dialogTitle"></strong><span id="dialogCredit"></span></div>
+  </dialog>
+
+  <noscript><div class="noscript-message">Este portal utiliza JavaScript para pesquisa, navegação e galeria. Ative o JavaScript no navegador para usar todos os recursos.</div></noscript>
+</body>
+</html>
